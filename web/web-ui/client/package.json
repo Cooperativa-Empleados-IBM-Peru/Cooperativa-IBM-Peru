@@ -49,9 +49,9 @@
     "zone.js": "0.11.8"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "v12-lts",
+    "@angular-devkit/build-angular": "v22-lts",
     "@angular/cdk": "v12-lts",
-    "@angular/cli": "v12-lts",
+    "@angular/cli": "v22-lts",
     "@angular/compiler": "v12-lts",
     "@angular/compiler-cli": "v12-lts",
     "@babel/core": "7.19.1",
@@ -60,7 +60,7 @@
     "@storybook/addon-essentials": "6.5.12",
     "@storybook/addon-interactions": "6.5.12",
     "@storybook/addon-links": "6.5.12",
-    "@storybook/angular": "6.5.12",
+    "@storybook/angular": "11.0.2",
     "@storybook/builder-webpack5": "6.5.12",
     "@storybook/manager-webpack5": "6.5.12",
     "@storybook/testing-library": "0.0.13",
